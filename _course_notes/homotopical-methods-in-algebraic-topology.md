@@ -1,5 +1,6 @@
 ---
 date: 2025-09-01
+subject: "Geometry and Topology"
 title: "Homotopical Methods in Algebraic Topology"
 pdfurl: /files/AT2.pdf
 ---

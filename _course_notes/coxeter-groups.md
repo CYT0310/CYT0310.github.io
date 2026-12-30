@@ -1,5 +1,6 @@
 ---
 date: 2025-01-01
+subject: "Algebra"
 title: "Coxeter Groups"
 pdfurl: /files/Part%203%20Coxeter%20Groups.pdf
 ---

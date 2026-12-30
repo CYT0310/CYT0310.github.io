@@ -1,5 +1,6 @@
 ---
 date: 2025-01-01
+subject: "Algebraic Geometry"
 title: "Abelian Varieties"
 pdfurl: /files/Abelian%20Varieties.pdf
 ---

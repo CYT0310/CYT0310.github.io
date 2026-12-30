@@ -1,9 +1,8 @@
 ---
 layout: archive
-title: "Course Notes"
-permalink: /course-notes/
-author_profile: false
 ---
+
+<p><a href="{{ '/course-notes/' | relative_url }}">← All Course Notes</a></p>
 
 <p class="notice--warning"><strong>Please note:</strong> These notes have not been carefully checked and may contain typos, errors, or omissions. Any such mistakes are almost certainly my own. Please read with care; corrections and comments are very welcome.</p>
 
@@ -13,18 +12,11 @@ author_profile: false
 {% assign last_note = site.course_notes | where: "relative_path", "_course_notes/weil-conjectures.md" %}
 {% assign notes = pinned_notes | concat: fourth_note | concat: dated_notes | concat: last_note %}
 
-{% for note in notes %}
-  <section>
-    <h2>{{ note.title | escape }}</h2>
-
-    {{ note.content | markdownify }}
-
-    {% if note.pdfurl %}
-      <p>
-        <a href="{{ note.pdfurl | relative_url }}">
-          Download notes (PDF)
-        </a>
-      </p>
-    {% endif %}
-  </section>
+{% assign subject_notes = notes | where: "subject", page.title %}
+{% for note in subject_notes %}
+  <h2>{{ note.title | escape }}</h2>
+  {{ note.content | markdownify }}
+  {% if note.pdfurl %}
+    <p><a href="{{ note.pdfurl | relative_url }}">Download notes (PDF)</a></p>
+  {% endif %}
 {% endfor %}

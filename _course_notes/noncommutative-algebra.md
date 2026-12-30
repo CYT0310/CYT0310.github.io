@@ -1,5 +1,6 @@
 ---
 date: 2026-02-01
+subject: "Algebra"
 title: "Noncommutative Algebra"
 pdfurl: /files/Noncommalg.pdf
 ---
